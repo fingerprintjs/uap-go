@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ua-parser/uap-go/uaparser"
+	"github.com/fingerprintjs/uap-go/uaparser"
 	"gopkg.in/yaml.v3"
 )
 
