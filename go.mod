@@ -1,4 +1,4 @@
-module github.com/ua-parser/uap-go
+module github.com/fingerprintjs/uap-go
 
 go 1.22.11
 
