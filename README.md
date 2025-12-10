@@ -1,3 +1,15 @@
+# Why This Fork Exists
+
+We chose to fork this project so we can use two different versions of the same library simultaneously.
+
+How Go Handles Versions (Minimal Version Selection)
+•	Go selects one version per module path (e.g., github.com/hashicorp/golang-lru) for the entire build.
+•	If any dependency requires a newer version of a module, Go’s MVS will upgrade the entire build to that newer version.
+•	Because the upstream library does not provide semantically distinct versioning that fits our needs, forking was the most practical solution.
+
+### Temporary Measure
+This fork is a short-term approach. Once we settle on the appropriate version, we will integrate the latest ua-parser￼ directly and remove this fork from our codebase.
+
 # Golang User Agent parser
 
 This is the Go implementation of the [ua-parser](https://github.com/ua-parser)
